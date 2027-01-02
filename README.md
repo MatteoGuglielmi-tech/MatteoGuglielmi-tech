@@ -28,7 +28,7 @@ Whether it's computer vision, code security, NLP, or whatever domain lands on my
 ```yaml
 focus:
   what:     "Applied AI & Deep Learning"
-  domains:  ["Computer Vision", "Code Security", "NLP", "whatever's next"]
+  domains:  ["Agentic Workflows", "FDE", "Computer Vision", "Code Security", "NLP", "whatever's next"]
 
 philosophy:
   - Pick the right technology, not the trendiest
