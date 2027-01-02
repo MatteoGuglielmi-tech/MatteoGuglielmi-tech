@@ -29,12 +29,12 @@ Whether it's computer vision, code security, NLP, or whatever domain lands on my
 focus:
   what:     "Applied AI & Deep Learning"
   domains:  ["Computer Vision", "Code Security", "NLP", "whatever's next"]
-  methods:  ["Segmentation", "Detection", "Classification", "LLMs"]
 
 philosophy:
   - Pick the right technology, not the trendiest
   - Results mean nothing without rigorous evaluation
   - If the tooling isn't customized, you're leaving speed on the table
+  - I read code btw
 
 beyond_code:
   - Obsessive dotfiles tinkerer
